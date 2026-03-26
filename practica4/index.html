@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Formulario-Cerda Amado 602</title>
+</head>
+<body>
+
+	<h2>Formularios</h2>
+	<h4>Por: Cerda Amado 602</h4>
+	<p>Los Formularios son campos que permiten el ingreso de datos a la pagina, esto permite la interaccion con el usuario.</p>
+
+	<hr>
+
+	<form method="get">
+		<label>Nombre:</label>
+		<input type="text" name="nombre" placeholder="Nombre completo" size="50" required>
+		
+		<br>
+        <label>Correo Electronico:</label>
+        <input type="email" name="correo" placeholder="Escribe tu Correo" required size="40">
+
+        <br>
+
+        <label>Contraseña:</label>
+        <input type="password" name="clave" placeholder="Minimo 8 caracteres" minlength="8">
+        <br>  
+        <label>Fecha de Nacimiento</label>
+        <input type="date" name="fecha" required>
+        <br>
+        <label>Nacionalidad:</label>
+        <select>
+        	<option selected disabled>Seleciona Pais</option>
+        	<option>Mexico</option>
+        	<option>Japon</option>
+        	<option>E.U.A</option>
+        	<option>Rusia</option>
+        	<option>Brasil</option>
+        	<option>Iran</option>
+        	<option>Siria</option>
+        	<option>China</option>
+        	<option>India</option>
+        	<option>Alemania</option>
+        </select>
+
+        <br>
+        <label>Seleciona tus pasatiempos:</label> <br>
+        <input type="checkbox" name="">Leer <br>
+        <input type="checkbox" name="">Escuchar Musica <br>
+        <input type="checkbox" name="">pintar <br>
+        <input type="checkbox" name="">Escribir <br>
+        <input type="checkbox" name="">Wachar Peliculas <br>
+
+
+        <label>Género:</label>
+        Hombre <input type="radio" name="genero">
+        Mujer <input type="radio" name="genero">
+        Prefiero no decirlo <input type="radio" name="genero">
+        Soy Theriam Awebo Guaf Guaf <input type="radio" name="genero">
+
+
+        <br> 
+        <label>Sube Tu Foto:</label>  
+        <input type="file" name="archivo">
+        <br>
+        <label>Escribe un Mnesaje:</label>
+        <br>
+        <textarea required placeholder="Escribe un mensaje"></textarea>
+        
+
+
+        <br>
+        <br>
+        <input type="submit" name="boton" value="Contacta al 602">
+
+        <input type="reset" name="limpiar">
+
+
+	</form>
+
+    <hr>
+    <a href="../index.html">Volver De Mi Presect...</a>
+
+</body>
+</html>
